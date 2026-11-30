@@ -1,0 +1,14 @@
+{
+  "model": "opus",
+  "theme": "auto",
+  "editorMode": "vim",
+  "fileCheckpointingEnabled": true,
+  "remoteControlAtStartup": true,
+  "inputNeededNotifEnabled": true,
+  "agentPushNotifEnabled": true,
+  "hooks": {
+  "SessionStart": [
+    { "hooks": [ { "type": "command", "command": "${CLAUDE_CONFIG_DIR:-$HOME/.claude}/hooks/jobs.sh" } ] }
+  ]
+}
+}
